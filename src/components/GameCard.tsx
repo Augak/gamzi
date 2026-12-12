@@ -1,0 +1,4 @@
+import { ArrowUpRight, Sparkles } from 'lucide-react';
+import type { GameInfo } from '../types';
+const colors=['card-lilac','card-yellow','card-mint','card-peach','card-blue'];
+export function GameCard({game,index,wins,onPlay}:{game:GameInfo;index:number;wins:number;onPlay:(g:GameInfo)=>void}){return <button className={`game-card ${colors[index%colors.length]}`} onClick={()=>onPlay(game)} aria-label={`Play ${game.title}`}><span className="game-glyph" aria-hidden="true">{['✦','◉','✳','◆','✴'][index%5]}</span><span className="game-card-copy"><span className="game-name">{game.title}</span><span className="game-meta">{wins?`${wins} ${wins===1?'win':'wins'}`:'Ready when you are'}</span></span><span className="game-card-go"><ArrowUpRight size={17}/></span>{index===0&&<span className="popular-tag"><Sparkles size={11}/> PICK</span>}</button>}
