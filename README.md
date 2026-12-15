@@ -1,1 +1,80 @@
-<div align="center">\n\n<img src="./public/icon.svg" alt="Gamzi mark" width="64" />\n\n# Gamzi\n\n### A small, mobile-first home for thoughtful puzzle breaks.\n\n[**Play the live preview →**](https://gamzi.vercel.app) · [Browse the source](https://github.com/Augak/gamzi)\n\n</div>\n\nGamzi is a React + TypeScript puzzle hub built with Vite. Pick a game, play a seeded challenge, and keep your progress on this device. It is an active prototype—not a connected multiplayer service.\n\n## At a glance\n\n| | What is here |\n|:--|:--|\n| 🧩 **Nine puzzle modules** | Crossclimb, Mini Sudoku, Patches, Pinpoint, Queens, Sumbreak, Tango, Wend, and Zip. The hub discovers game modules from `src/games/`. |\n| 🔗 **Seeded challenges** | Challenge links carry a seed so the same puzzle can be opened again or shared. |\n| 🏅 **Personal progress** | Wins, tutorials, and awards are saved locally. The Ranks view is device-local; it is not a global leaderboard. |\n| 🏁 **Practice race view** | Race paces are explicitly simulated. There are no live rooms or human opponents. |\n| 📲 **Installable web app** | A service worker caches the app shell and same-origin assets after the first load, enabling offline use where the browser supports it. |\n\n> **Prototype boundary:** saved results are local to the browser/device. Gamzi does not currently provide accounts, cross-device sync, or live multiplayer.\n\n## Try it\n\nOpen [gamzi.vercel.app](https://gamzi.vercel.app) in a modern browser. Choose a game from the Games view; use the bottom navigation to explore Games, Race, Ranks, and Awards.\n\n## Run locally\n\nYou will need Node.js with Corepack available. From the repository root:\n\n```sh\ncorepack pnpm install\ncorepack pnpm dev\n```\n\nVite prints the local development URL. To type-check and create a production bundle:\n\n```sh\ncorepack pnpm build\n```\n\nTo serve the built bundle locally:\n\n```sh\ncorepack pnpm preview\n```\n\n## Add a game\n\n1. Add a `.tsx` or `.ts` module under `src/games/` (nested folders are supported).\n2. Export a React component as the module default. It receives `seed: string` and `onWin(result)`, where `result` contains numeric `hints` and `moves`.\n3. Use the seed to make the challenge reproducible, and call `onWin` once when a run is completed. Keep that game controls, hint logic, and move counting inside its component.\n\nThe hub derives the displayed title from the module filename and discovers eligible default exports at build time.\n\n## Project map\n\n```text\nsrc/\n├── App.tsx          # Hub shell, navigation, game discovery, and views\n├── components/      # Shared cards, navigation, modals, tutorials, and toasts\n├── engine/          # Puzzle-generation helpers\n├── games/           # Independently composed game modules\n├── lib/             # Local save and seed utilities\n└── types.ts         # Shared game and save-data types\npublic/              # App icon, web manifest, and service worker\ntests/               # Existing project tests\n```\n\n## Built with\n\nReact 18, TypeScript, Vite, Tailwind CSS 4, Framer Motion, and Lucide icons. Dependencies are managed with pnpm.\n\n## Screenshots\n\nNo genuine app screenshots are tracked in this repository yet, so this README links to the live build rather than using mockups.\n
+<div align="center">
+
+<img src="./public/icon.svg" alt="Gamzi mark" width="64" />
+
+# Gamzi
+
+### A small, mobile-first home for thoughtful puzzle breaks.
+
+[**Play the live preview →**](https://gamzi.vercel.app) · [Browse the source](https://github.com/Augak/gamzi)
+
+</div>
+
+Gamzi is a React + TypeScript puzzle hub built with Vite. Pick a game, play a seeded challenge, and keep your progress on this device. It is an active prototype—not a connected multiplayer service.
+
+## At a glance
+
+| | What is here |
+|:--|:--|
+| 🧩 **Nine puzzle modules** | Crossclimb, Mini Sudoku, Patches, Pinpoint, Queens, Sumbreak, Tango, Wend, and Zip. The hub discovers game modules from `src/games/`. |
+| 🔗 **Seeded challenges** | Challenge links carry a seed so the same puzzle can be opened again or shared. |
+| 🏅 **Personal progress** | Wins, tutorials, and awards are saved locally. The Ranks view is device-local; it is not a global leaderboard. |
+| 🏁 **Practice race view** | Race paces are explicitly simulated. There are no live rooms or human opponents. |
+| 📲 **Installable web app** | A service worker caches the app shell and same-origin assets after the first load, enabling offline use where the browser supports it. |
+
+> **Prototype boundary:** saved results are local to the browser/device. Gamzi does not currently provide accounts, cross-device sync, or live multiplayer.
+
+## Try it
+
+Open [gamzi.vercel.app](https://gamzi.vercel.app) in a modern browser. Choose a game from the Games view; use the bottom navigation to explore Games, Race, Ranks, and Awards.
+
+## Run locally
+
+You will need Node.js with Corepack available. From the repository root:
+
+```sh
+corepack pnpm install
+corepack pnpm dev
+```
+
+Vite prints the local development URL. To type-check and create a production bundle:
+
+```sh
+corepack pnpm build
+```
+
+To serve the built bundle locally:
+
+```sh
+corepack pnpm preview
+```
+
+## Add a game
+
+1. Add a `.tsx` or `.ts` module under `src/games/` (nested folders are supported).
+2. Export a React component as the module default. It receives `seed: string` and `onWin(result)`, where `result` contains numeric `hints` and `moves`.
+3. Use the seed to make the challenge reproducible, and call `onWin` once when a run is completed. Keep game controls, hint logic, and move counting inside the component.
+
+The hub derives the displayed title from the module filename and discovers eligible default exports at build time.
+
+## Project map
+
+```text
+src/
+├── App.tsx          # Hub shell, navigation, game discovery, and views
+├── components/      # Shared cards, navigation, modals, tutorials, and toasts
+├── engine/          # Puzzle-generation helpers
+├── games/           # Independently composed game modules
+├── lib/             # Local save and seed utilities
+└── types.ts         # Shared game and save-data types
+public/              # App icon, web manifest, and service worker
+tests/               # Existing project tests
+```
+
+## Built with
+
+React 18, TypeScript, Vite, Tailwind CSS 4, Framer Motion, and Lucide icons. Dependencies are managed with pnpm.
+
+## Screenshots
+
+No genuine app screenshots are tracked in this repository yet, so this README links to the live build rather than using mockups.
