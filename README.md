@@ -75,6 +75,8 @@ tests/               # Existing project tests
 
 React 18, TypeScript, Vite, Tailwind CSS 4, Framer Motion, and Lucide icons. Dependencies are managed with pnpm.
 
-## Screenshots
+## Screenshot
 
-No genuine app screenshots are tracked in this repository yet, so this README links to the live build rather than using mockups.
+<p align="center"><img src="./docs/screenshots/gamzi-home.png" alt="Gamzi mobile home screen with nine puzzle cards and Games, Race, Ranks, and Awards navigation" width="300" /></p>
+
+Captured from the [live preview](https://gamzi.vercel.app).
