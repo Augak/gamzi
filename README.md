@@ -1,8 +1,6 @@
+<p align="center"><img src="./docs/gamzi-banner.svg" alt="Gamzi: a home for short puzzle breaks" width="100%" /></p>
+
 <div align="center">
-
-<img src="./public/icon.svg" alt="Gamzi mark" width="64" />
-
-# Gamzi
 
 ### A small, mobile-first home for thoughtful puzzle breaks.
 
