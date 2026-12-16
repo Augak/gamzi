@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Gamzi</title><desc id="desc">A warm, colorful puzzle-grid banner for Gamzi.</desc>
+<rect width="1200" height="320" rx="28" fill="#101827"/>
+<circle cx="1040" cy="-35" r="230" fill="#1e2b3e"/>
+<text x="76" y="132" fill="#f6f3eb" font-family="system-ui, sans-serif" font-size="72" font-weight="750" letter-spacing="-3">GAMZI</text>
+<text x="80" y="188" fill="#b7e4c7" font-family="system-ui, sans-serif" font-size="25" font-weight="500">A little room for a good puzzle break.</text>
+<g transform="translate(790 48)" stroke="#101827" stroke-width="6">
+<rect x="0" y="0" width="92" height="92" rx="19" fill="#b7e4c7"/><rect x="106" y="0" width="92" height="92" rx="19" fill="#f1a772"/><rect x="212" y="0" width="92" height="92" rx="19" fill="#8174d2"/>
+<rect x="0" y="106" width="92" height="92" rx="19" fill="#f1a772"/><rect x="106" y="106" width="92" height="92" rx="19" fill="#8174d2"/><rect x="212" y="106" width="92" height="92" rx="19" fill="#b7e4c7"/>
+<circle cx="46" cy="46" r="9" fill="#101827" stroke="none"/><circle cx="152" cy="152" r="9" fill="#101827" stroke="none"/><circle cx="258" cy="46" r="9" fill="#101827" stroke="none"/>
+</g></svg>
